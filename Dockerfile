@@ -1,4 +1,4 @@
-FROM public-mirror.nysupport.wiki:8443/wecube/terrafrom-base:v1.0.5
+FROM ccr.ccs.tencentyun.com/webankpartners/terrafrom-base:v1.0.5
 
 ENV BASE_HOME=/app/terraform
 
